@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maaz | Glow Naturally - Luxury Cosmetics & Skincare</title>
+    <meta name="description"
+        content="Discover Maaz Luxury Cosmetics & Skincare. Premium beauty essentials for the modern woman. Glow naturally with our curated collection.">
+
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/index.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Maaz<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="track-order.html">Track Order</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <button class="icon-btn search-toggle"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="icon-btn user-link"><i class="fa-regular fa-user"></i></button>
+                <button class="icon-btn cart-toggle">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="icon-btn menu-toggle"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero section"
+        style="background: linear-gradient(135deg, var(--bg-hero) 0%, rgba(244,230,224,0.5) 100%); min-height: 90vh; display: flex; align-items: center; margin-top: 80px; position: relative; overflow: hidden;">
+        <div class="container"
+            style="display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: var(--space-lg);">
+            <div class="hero-content fade-in-left">
+                <span
+                    style="text-transform: uppercase; letter-spacing: 0.2em; font-size: 0.8rem; color: var(--color-primary-dark); font-weight: 600; display: block; margin-bottom: 1rem;">Welcome
+                    to Luxury</span>
+                <h1>Glow Naturally<br>with Qazi Muaaz Nasir</h1>
+                <p style="font-size: 1.2rem; margin-bottom: 2.5rem; max-width: 500px;">Luxury Skincare & Beauty
+                    Essentials designed to enhance your natural radiance with premium, clean ingredients.</p>
+                <div class="hero-actions" style="display: flex; gap: var(--space-sm);">
+                    <a href="shop.html" class="btn btn-primary">Shop Now</a>
+                    <a href="#collections" class="btn btn-secondary">Explore Collection</a>
+                </div>
+            </div>
+            <div class="hero-image fade-in-right" style="position: relative;">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc4033c8?auto=format&fit=crop&w=1000&q=80"
+                    alt="Premium Cosmetics"
+                    style="width: 100%; height: auto; object-fit: cover; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+                <!-- Floating Elements -->
+                <div class="floating-item floating"
+                    style="position: absolute; top: 10%; right: -5%; background: white; padding: 1rem; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                    <img src="assets/images/lipstick.png" alt="Lipstick" style="width: 60px;">
+                    <div style="font-size: 0.7rem; font-weight: 600;">NEW ARRIVAL</div>
+                </div>
+                <div class="floating-item floating delay-2"
+                    style="position: absolute; bottom: 10%; left: -5%; background: white; padding: 1rem; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                    <div style="font-family: var(--font-heading); color: var(--color-primary-dark); font-size: 1.5rem;">
+                        Organic</div>
+                    <div style="font-size: 0.6rem; letter-spacing: 1px;">100% NATURAL</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="grid"
+                style="display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-lg); text-align: center;">
+                <div class="benefit-item zoom-in delay-1">
+                    <i class="fa-solid fa-leaf"
+                        style="font-size: 2.5rem; color: var(--color-primary); margin-bottom: 1.5rem;"></i>
+                    <h3 style="font-size: 1.5rem;">Pure Ingredients</h3>
+                    <p>We source only the finest botanical extracts, ensuring your skin receives nature's best without
+                        harsh chemicals.</p>
+                </div>
+                <div class="benefit-item zoom-in delay-2">
+                    <i class="fa-solid fa-flask"
+                        style="font-size: 2.5rem; color: var(--color-primary); margin-bottom: 1.5rem;"></i>
+                    <h3 style="font-size: 1.5rem;">Science-Backed</h3>
+                    <p>Our formulas are developed by dermatologists using cutting-edge research for visible, lasting
+                        results.</p>
+                </div>
+                <div class="benefit-item zoom-in delay-3">
+                    <i class="fa-solid fa-earth-americas"
+                        style="font-size: 2.5rem; color: var(--color-primary); margin-bottom: 1.5rem;"></i>
+                    <h3 style="font-size: 1.5rem;">Cruelty Free</h3>
+                    <p>We believe in beauty without compromise. All our products are ethically sourced and never tested
+                        on animals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="collections" class="section">
+        <div class="container">
+            <div class="section-header text-center fade-in-up" style="margin-bottom: var(--space-lg);">
+                <h2 style="font-size: 2.5rem;">Shop by Category</h2>
+                <div style="width: 50px; height: 1px; background: var(--color-primary); margin: 1rem auto;"></div>
+            </div>
+
+            <div class="category-grid"
+                style="display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-md);">
+                <!-- Skincare -->
+                <a href="shop.html?category=skincare" class="category-card fade-in-up"
+                    style="position: relative; height: 400px; overflow: hidden; border-radius: var(--radius-md);">
+                    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80"
+                        alt="Skincare"
+                        style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; right: 0; padding: 2rem; background: linear-gradient(to top, rgba(0,0,0,0.4), transparent); color: white; text-align: center;">
+                        <h3 style="color: white; margin-bottom: 0;">Skincare</h3>
+                    </div>
+                </a>
+                <!-- Makeup -->
+                <a href="shop.html?category=makeup" class="category-card fade-in-up"
+                    style="position: relative; height: 400px; overflow: hidden; border-radius: var(--radius-md);">
+                    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc5d044?auto=format&fit=crop&w=600&q=80"
+                        alt="Makeup" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; right: 0; padding: 2rem; background: linear-gradient(to top, rgba(0,0,0,0.4), transparent); color: white; text-align: center;">
+                        <h3 style="color: white; margin-bottom: 0;">Makeup</h3>
+                    </div>
+                </a>
+                <!-- Haircare -->
+                <a href="shop.html?category=haircare" class="category-card fade-in-up"
+                    style="position: relative; height: 400px; overflow: hidden; border-radius: var(--radius-md);">
+                    <img src="https://images.unsplash.com/photo-1527799822344-42ad8c5827d7?auto=format&fit=crop&w=600&q=80"
+                        alt="Haircare"
+                        style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; right: 0; padding: 2rem; background: linear-gradient(to top, rgba(0,0,0,0.4), transparent); color: white; text-align: center;">
+                        <h3 style="color: white; margin-bottom: 0;">Haircare</h3>
+                    </div>
+                </a>
+                <!-- Tools -->
+                <a href="shop.html?category=tools" class="category-card fade-in-up"
+                    style="position: relative; height: 400px; overflow: hidden; border-radius: var(--radius-md);">
+                    <img src="https://images.unsplash.com/photo-1600612232386-35380582531d?auto=format&fit=crop&w=600&q=80"
+                        alt="Tools" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s;">
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; right: 0; padding: 2rem; background: linear-gradient(to top, rgba(0,0,0,0.4), transparent); color: white; text-align: center;">
+                        <h3 style="color: white; margin-bottom: 0;">Beauty Tools</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="section" style="background-color: var(--bg-card); border-top: 1px solid rgba(0,0,0,0.03);">
+        <div class="container">
+            <div class="section-header fade-in-up"
+                style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: var(--space-lg);">
+                <div>
+                    <h2 style="font-size: 2.5rem; margin-bottom: 0.5rem;">Bestsellers</h2>
+                    <p style="margin-bottom: 0;">Our most loved products, chosen by you.</p>
+                </div>
+                <a href="shop.html" style="font-weight: 500; border-bottom: 1px solid var(--color-primary);">View All
+                    Products</a>
+            </div>
+
+            <div class="product-grid"
+                style="display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-md);">
+                <!-- Product 1 -->
+                <div class="product-card fade-in-up">
+                    <div class="product-img"
+                        style="position: relative; height: 350px; background: var(--bg-main); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1rem;">
+                        <img src="assets/images/lipstick.png" alt="Matte Lipstick"
+                            style="width: 100%; height: 100%; object-fit: contain; padding: 2rem;">
+                        <div class="product-badge"
+                            style="position: absolute; top: 15px; left: 15px; background: white; padding: 4px 12px; font-size: 0.7rem; font-weight: 700; border-radius: var(--radius-full);">
+                            BEST SELLER</div>
+                        <div class="product-actions"
+                            style="position: absolute; bottom: 15px; left: 15px; right: 15px; display: flex; gap: 10px; opacity: 0; transition: all 0.3s; transform: translateY(10px);">
+                            <button class="btn btn-primary add-to-cart"
+                                style="flex: 1; padding: 0.8rem; font-size: 0.8rem;">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span
+                            style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Makeup</span>
+                        <h4 style="font-size: 1.1rem; margin: 0.2rem 0;"><a href="product.html">Maaz Velvet Matte
+                                Lipstick</a></h4>
+                        <div class="price" style="font-weight: 600; color: var(--color-primary-dark);">$24.00</div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card fade-in-up">
+                    <div class="product-img"
+                        style="position: relative; height: 350px; background: var(--bg-main); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1rem;">
+                        <img src="assets/images/cream.png" alt="Radiance Cream"
+                            style="width: 100%; height: 100%; object-fit: contain; padding: 2rem;">
+                        <div class="product-actions"
+                            style="position: absolute; bottom: 15px; left: 15px; right: 15px; display: flex; gap: 10px; opacity: 0; transition: all 0.3s; transform: translateY(10px);">
+                            <button class="btn btn-primary add-to-cart"
+                                style="flex: 1; padding: 0.8rem; font-size: 0.8rem;">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span
+                            style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Skincare</span>
+                        <h4 style="font-size: 1.1rem; margin: 0.2rem 0;"><a href="product.html">Hydra-Glow Radiance
+                                Cream</a></h4>
+                        <div class="price" style="font-weight: 600; color: var(--color-primary-dark);">$48.00</div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card fade-in-up">
+                    <div class="product-img"
+                        style="position: relative; height: 350px; background: var(--bg-main); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=400&q=80"
+                            alt="Face Serum" style="width: 100%; height: 100%; object-fit: contain; padding: 2rem;">
+                        <div class="product-actions"
+                            style="position: absolute; bottom: 15px; left: 15px; right: 15px; display: flex; gap: 10px; opacity: 0; transition: all 0.3s; transform: translateY(10px);">
+                            <button class="btn btn-primary add-to-cart"
+                                style="flex: 1; padding: 0.8rem; font-size: 0.8rem;">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span
+                            style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Skincare</span>
+                        <h4 style="font-size: 1.1rem; margin: 0.2rem 0;"><a href="product.html">Pure Vitamin C Serum</a>
+                        </h4>
+                        <div class="price" style="font-weight: 600; color: var(--color-primary-dark);">$55.00</div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card fade-in-up">
+                    <div class="product-img"
+                        style="position: relative; height: 350px; background: var(--bg-main); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc4033c8?auto=format&fit=crop&w=400&q=80"
+                            alt="Blush Palette" style="width: 100%; height: 100%; object-fit: contain; padding: 2rem;">
+                        <div class="product-actions"
+                            style="position: absolute; bottom: 15px; left: 15px; right: 15px; display: flex; gap: 10px; opacity: 0; transition: all 0.3s; transform: translateY(10px);">
+                            <button class="btn btn-primary add-to-cart"
+                                style="flex: 1; padding: 0.8rem; font-size: 0.8rem;">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span
+                            style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Makeup</span>
+                        <h4 style="font-size: 1.1rem; margin: 0.2rem 0;"><a href="product.html">Rose Dust Blush
+                                Palette</a></h4>
+                        <div class="price" style="font-weight: 600; color: var(--color-primary-dark);">$32.00</div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card fade-in-up">
+                    <div class="product-img"
+                        style="position: relative; height: 350px; background: var(--bg-main); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=400&q=80"
+                            alt="Setting Powder" style="width: 100%; height: 100%; object-fit: contain; padding: 2rem;">
+                        <div class="product-actions"
+                            style="position: absolute; bottom: 15px; left: 15px; right: 15px; display: flex; gap: 10px; opacity: 0; transition: all 0.3s; transform: translateY(10px);">
+                            <button class="btn btn-primary add-to-cart"
+                                style="flex: 1; padding: 0.8rem; font-size: 0.8rem;">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span
+                            style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Makeup</span>
+                        <h4 style="font-size: 1.1rem; margin: 0.2rem 0;"><a href="product.html">Luminous Setting
+                                Powder</a></h4>
+                        <div class="price" style="font-weight: 600; color: var(--color-primary-dark);">$38.00</div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card fade-in-up">
+                    <div class="product-img"
+                        style="position: relative; height: 350px; background: var(--bg-main); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=400&q=80"
+                            alt="Highlighter" style="width: 100%; height: 100%; object-fit: contain; padding: 2rem;">
+                        <div class="product-actions"
+                            style="position: absolute; bottom: 15px; left: 15px; right: 15px; display: flex; gap: 10px; opacity: 0; transition: all 0.3s; transform: translateY(10px);">
+                            <button class="btn btn-primary add-to-cart"
+                                style="flex: 1; padding: 0.8rem; font-size: 0.8rem;">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span
+                            style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Makeup</span>
+                        <h4 style="font-size: 1.1rem; margin: 0.2rem 0;"><a href="product.html">Glow Enhancing
+                                Highlighter</a></h4>
+                        <div class="price" style="font-weight: 600; color: var(--color-primary-dark);">$28.00</div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card fade-in-up">
+                    <div class="product-img"
+                        style="position: relative; height: 350px; background: var(--bg-main); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1599305090598-fe179d501227?auto=format&fit=crop&w=400&q=80"
+                            alt="Essential Cleanser"
+                            style="width: 100%; height: 100%; object-fit: contain; padding: 2rem;">
+                        <div class="product-actions"
+                            style="position: absolute; bottom: 15px; left: 15px; right: 15px; display: flex; gap: 10px; opacity: 0; transition: all 0.3s; transform: translateY(10px);">
+                            <button class="btn btn-primary add-to-cart"
+                                style="flex: 1; padding: 0.8rem; font-size: 0.8rem;">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span
+                            style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Skincare</span>
+                        <h4 style="font-size: 1.1rem; margin: 0.2rem 0;"><a href="product.html">Pure Botanical
+                                Cleanser</a></h4>
+                        <div class="price" style="font-weight: 600; color: var(--color-primary-dark);">$34.00</div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card fade-in-up">
+                    <div class="product-img"
+                        style="position: relative; height: 350px; background: var(--bg-main); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=400&q=80"
+                            alt="Matte Foundation"
+                            style="width: 100%; height: 100%; object-fit: contain; padding: 2rem;">
+                        <div class="product-actions"
+                            style="position: absolute; bottom: 15px; left: 15px; right: 15px; display: flex; gap: 10px; opacity: 0; transition: all 0.3s; transform: translateY(10px);">
+                            <button class="btn btn-primary add-to-cart"
+                                style="flex: 1; padding: 0.8rem; font-size: 0.8rem;">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span
+                            style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Makeup</span>
+                        <h4 style="font-size: 1.1rem; margin: 0.2rem 0;"><a href="product.html">Flawless Matte
+                                Foundation</a></h4>
+                        <div class="price" style="font-weight: 600; color: var(--color-primary-dark);">$42.00</div>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card fade-in-up">
+                    <div class="product-img"
+                        style="position: relative; height: 350px; background: var(--bg-main); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc4033c8?auto=format&fit=crop&w=400&q=80"
+                            alt="Rose Dust Blush Palette"
+                            style="width: 100%; height: 100%; object-fit: contain; padding: 2rem;">
+                        <div class="product-actions"
+                            style="position: absolute; bottom: 15px; left: 15px; right: 15px; display: flex; gap: 10px; opacity: 0; transition: all 0.3s; transform: translateY(10px);">
+                            <button class="btn btn-primary add-to-cart"
+                                style="flex: 1; padding: 0.8rem; font-size: 0.8rem;">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span
+                            style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Makeup</span>
+                        <h4 style="font-size: 1.1rem; margin: 0.2rem 0;"><a href="product.html">Rose Dust Blush
+                                Palette</a></h4>
+                        <div class="price" style="font-weight: 600; color: var(--color-primary-dark);">$32.00</div>
+                    </div>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="product-card fade-in-up">
+                    <div class="product-img"
+                        style="position: relative; height: 350px; background: var(--bg-main); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=400&q=80"
+                            alt="Pure Vitamin C Serum"
+                            style="width: 100%; height: 100%; object-fit: contain; padding: 2rem;">
+                        <div class="product-actions"
+                            style="position: absolute; bottom: 15px; left: 15px; right: 15px; display: flex; gap: 10px; opacity: 0; transition: all 0.3s; transform: translateY(10px);">
+                            <button class="btn btn-primary add-to-cart"
+                                style="flex: 1; padding: 0.8rem; font-size: 0.8rem;">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span
+                            style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Skincare</span>
+                        <h4 style="font-size: 1.1rem; margin: 0.2rem 0;"><a href="product.html">Pure Vitamin C Serum</a>
+                        </h4>
+                        <div class="price" style="font-weight: 600; color: var(--color-primary-dark);">$55.00</div>
+                    </div>
+                </div>
+
+                <!-- Product 11 -->
+                <div class="product-card fade-in-up">
+                    <div class="product-img"
+                        style="position: relative; height: 350px; background: var(--bg-main); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc5d044?auto=format&fit=crop&w=400&q=80"
+                            alt="Hydrating Mist" style="width: 100%; height: 100%; object-fit: contain; padding: 2rem;">
+                        <div class="product-actions"
+                            style="position: absolute; bottom: 15px; left: 15px; right: 15px; display: flex; gap: 10px; opacity: 0; transition: all 0.3s; transform: translateY(10px);">
+                            <button class="btn btn-primary add-to-cart"
+                                style="flex: 1; padding: 0.8rem; font-size: 0.8rem;">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span
+                            style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Skincare</span>
+                        <h4 style="font-size: 1.1rem; margin: 0.2rem 0;"><a href="product.html">Rosewater Hydrating
+                                Mist</a></h4>
+                        <div class="price" style="font-weight: 600; color: var(--color-primary-dark);">$26.00</div>
+                    </div>
+                </div>
+
+                <!-- Product 12 -->
+                <div class="product-card fade-in-up">
+                    <div class="product-img"
+                        style="position: relative; height: 350px; background: var(--bg-main); border-radius: var(--radius-md); overflow: hidden; margin-bottom: 1rem;">
+                        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=400&q=80"
+                            alt="Night Repair Cream"
+                            style="width: 100%; height: 100%; object-fit: contain; padding: 2rem;">
+                        <div class="product-actions"
+                            style="position: absolute; bottom: 15px; left: 15px; right: 15px; display: flex; gap: 10px; opacity: 0; transition: all 0.3s; transform: translateY(10px);">
+                            <button class="btn btn-primary add-to-cart"
+                                style="flex: 1; padding: 0.8rem; font-size: 0.8rem;">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span
+                            style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Skincare</span>
+                        <h4 style="font-size: 1.1rem; margin: 0.2rem 0;"><a href="product.html">Intense Night Repair
+                                Cream</a></h4>
+                        <div class="price" style="font-weight: 600; color: var(--color-primary-dark);">$60.00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Now -->
+    <section class="section">
+        <div class="container">
+            <div
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-xl); align-items: center; background: var(--bg-hero); border-radius: var(--radius-lg); overflow: hidden; padding: var(--space-xl);">
+                <div class="fade-in-left">
+                    <span
+                        style="letter-spacing: 0.2em; font-size: 0.8rem; font-weight: 600; color: var(--color-primary-dark);">TRENDING
+                        NOW</span>
+                    <h2 style="font-size: 3.5rem; margin-top: 1rem;">The Nude Collection</h2>
+                    <p style="margin-bottom: 2rem; font-size: 1.1rem;">A curated selection of timeless essentials
+                        designed to complement every skin tone. Subtle, elegant, and effortlessly beautiful.</p>
+                    <a href="shop.html" class="btn btn-primary">Shop the Collection</a>
+                </div>
+                <div class="fade-in-right">
+                    <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80"
+                        alt="Trending"
+                        style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-lg);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="section" style="padding-bottom: 0;">
+        <div class="container">
+            <div class="promo-banner fade-in-up"
+                style="background: var(--bg-hero); border-radius: var(--radius-lg); padding: var(--space-xl); position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; text-align: center;">
+                <div style="max-width: 600px; position: relative; z-index: 2;">
+                    <span style="letter-spacing: 0.2em; font-size: 0.8rem; font-weight: 600;">LIMITED TIME OFFER</span>
+                    <h2 style="font-size: 3.5rem; margin: 1.5rem 0;">Get 20% Off Plus a Free Gift</h2>
+                    <p style="margin-bottom: 2rem;">On all orders over $75. Use code: <strong>GLOW20</strong> at
+                        checkout.</p>
+                    <a href="shop.html" class="btn btn-primary">Claim My Offer</a>
+                </div>
+                <!-- Decorative Circle -->
+                <div
+                    style="position: absolute; top: -100px; right: -100px; width: 400px; height: 400px; background: rgba(255,255,255,0.3); border-radius: 50%;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Gallery Style -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header text-center fade-in-up" style="margin-bottom: var(--space-lg);">
+                <h3 style="font-size: 0.9rem; letter-spacing: 0.3em; margin-bottom: 1rem; color: var(--text-light);">
+                    FOLLOW US @MAAZBEAUTY</h3>
+                <h2 style="font-size: 2.2rem;">Shop the Look</h2>
+            </div>
+
+            <div class="insta-grid" style="display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--space-sm);">
+                <div class="insta-item zoom-in delay-1" style="aspect-ratio: 1/1; overflow: hidden;"><img
+                        src="https://images.unsplash.com/photo-1596462502278-27bfdc4033c8?auto=format&fit=crop&w=300&q=80"
+                        alt="Instagram" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="insta-item zoom-in delay-2" style="aspect-ratio: 1/1; overflow: hidden;"><img
+                        src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=300&q=80"
+                        alt="Instagram" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="insta-item zoom-in delay-3" style="aspect-ratio: 1/1; overflow: hidden;"><img
+                        src="https://images.unsplash.com/photo-1515688594390-b649af70d282?auto=format&fit=crop&w=300&q=80"
+                        alt="Instagram" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="insta-item zoom-in delay-4" style="aspect-ratio: 1/1; overflow: hidden;"><img
+                        src="https://images.unsplash.com/photo-1522338242992-e1a54906a861?auto=format&fit=crop&w=300&q=80"
+                        alt="Instagram" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="insta-item zoom-in delay-1" style="aspect-ratio: 1/1; overflow: hidden;"><img
+                        src="https://images.unsplash.com/photo-1481338619377-6f6160acd40d?auto=format&fit=crop&w=300&q=80"
+                        alt="Instagram" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="insta-item zoom-in delay-2" style="aspect-ratio: 1/1; overflow: hidden;"><img
+                        src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=300&q=80"
+                        alt="Instagram" style="width:100%; height:100%; object-fit:cover;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" style="background: var(--color-accent-light);">
+        <div class="container">
+            <div class="section-header text-center fade-in-up">
+                <h2 style="font-size: 2.5rem; margin-bottom: 3rem;">Customer Stories</h2>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-md);">
+                <div class="testimonial-card fade-in-up delay-1"
+                    style="background: white; padding: 2rem; border-radius: var(--radius-md); box-shadow: var(--shadow-sm);">
+                    <div style="color: var(--color-primary); margin-bottom: 1rem;"><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p style="font-style: italic; margin-bottom: 1.5rem;">"The Hydra-Glow Cream is a game changer. My
+                        skin has never felt more hydrated and radiant. Truly luxurious!"</p>
+                    <div style="font-weight: 600;">- Sarah J.</div>
+                </div>
+                <div class="testimonial-card fade-in-up delay-2"
+                    style="background: white; padding: 2rem; border-radius: var(--radius-md); box-shadow: var(--shadow-sm);">
+                    <div style="color: var(--color-primary); margin-bottom: 1rem;"><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p style="font-style: italic; margin-bottom: 1.5rem;">"Finally found a brand that aligns with my
+                        values. Clean ingredients and stunning packaging. Love it!"</p>
+                    <div style="font-weight: 600;">- Emily R.</div>
+                </div>
+                <div class="testimonial-card fade-in-up delay-3"
+                    style="background: white; padding: 2rem; border-radius: var(--radius-md); box-shadow: var(--shadow-sm);">
+                    <div style="color: var(--color-primary); margin-bottom: 1rem;"><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                    <p style="font-style: italic; margin-bottom: 1.5rem;">"These products are incredibly effective. The
+                        Vitamin C serum cleared up my dark spots in weeks."</p>
+                    <div style="font-weight: 600;">- Michael T.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer"
+        style="background-color: #f4f1ef; padding: var(--space-xl) 0 var(--space-md); border-top: 1px solid rgba(0,0,0,0.05);">
+        <div class="container">
+            <div
+                style="display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.5fr; gap: var(--space-lg); padding-bottom: var(--space-lg);">
+                <div>
+                    <a href="index.html" class="logo"
+                        style="display: block; margin-bottom: 2rem;">Maaz<span>.</span></a>
+                    <p style="font-size: 0.95rem; max-width: 300px;">Experience luxury beauty with Maaz. We create
+                        premium skincare and cosmetics for those who appreciate natural radiance and elegant quality.
+                    </p>
+                    <div class="social-links" style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-p"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1.5rem; font-size: 1.2rem;">Quick Links</h4>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 0.8rem;"><a href="shop.html">Shop All</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="about.html">Our Story</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="contact.html">Contact Us</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="track-order.html">Track Order</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1.5rem; font-size: 1.2rem;">Support</h4>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 0.8rem;"><a href="shipping-policy.html">Shipping Policy</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="refund-policy.html">Refund Policy</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li style="margin-bottom: 0.8rem;"><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1.5rem; font-size: 1.2rem;">Subscribe</h4>
+                    <p style="font-size: 0.9rem; margin-bottom: 1.5rem;">Join the Maaz community and receive updates on
+                        new arrivals and exclusive offers.</p>
+                    <form style="display: flex; border-bottom: 1px solid var(--text-dark); padding-bottom: 0.5rem;">
+                        <input type="email" placeholder="Your email address"
+                            style="background: transparent; border: none; flex: 1; outline: none; font-family: var(--font-body);">
+                        <button type="submit"
+                            style="background: transparent; border: none; cursor: pointer; font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">Join</button>
+                    </form>
+                </div>
+            </div>
+
+            <div
+                style="border-top: 1px solid rgba(0,0,0,0.05); padding-top: var(--space-md); display: flex; justify-content: space-between; align-items: center; font-size: 0.85rem; color: var(--text-light);">
+                <p>&copy; 2026 Maaz Beauty. All rights reserved.</p>
+                <div style="display: flex; gap: 1rem;">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-cc-apple-pay"></i>
+                    <i class="fa-brands fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay"
+        style="position: fixed; inset: 0; background: rgba(0,0,0,0.4); z-index: 2000; opacity: 0; visibility: hidden; transition: 0.3s; backdrop-filter: blur(3px);">
+    </div>
+    <div class="cart-drawer"
+        style="position: fixed; top: 0; right: -400px; width: 400px; height: 100vh; background: white; z-index: 2001; transition: 0.4s cubic-bezier(0.16, 1, 0.3, 1); padding: 2rem; display: flex; flex-direction: column;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+            <h3 style="margin-bottom: 0;">Your Bag</h3>
+            <button class="cart-close"
+                style="background: none; border: none; font-size: 1.5rem; cursor: pointer;">&times;</button>
+        </div>
+
+        <div class="cart-items" style="flex: 1; overflow-y: auto;">
+            <p class="text-center" style="margin-top: 4rem; color: var(--text-light);">Your bag is currently empty.</p>
+        </div>
+
+        <div class="cart-footer" style="border-top: 1px solid rgba(0,0,0,0.05); padding-top: 1.5rem;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 1.5rem; font-weight: 600;">
+                <span>Total</span>
+                <span>$0.00</span>
+            </div>
+            <a href="shop.html" class="btn btn-primary" style="width: 100%;">Continue Shopping</a>
+        </div>
+    </div>
+
+    <style>
+        /* Special styles for product card interactions */
+        .product-card:hover .product-actions {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+
+        .product-card .product-img img {
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .product-card:hover .product-img img {
+            transform: scale(1.08);
+        }
+
+        .category-card:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Animation keyframes */
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        .cart-overlay.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .cart-drawer.open {
+            right: 0;
+        }
+
+        @media (max-width: 991px) {
+            .hero section {
+                min-height: auto;
+                padding-top: 4rem;
+            }
+
+            .hero .container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+
+            .hero-actions {
+                justify-content: center;
+            }
+
+            .category-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            footer .container>div:first-child {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .cart-drawer {
+                width: 100%;
+                right: -100%;
+            }
+        }
+    </style>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
